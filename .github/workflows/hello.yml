@@ -1,0 +1,8 @@
+naem: Hello
+on: push
+jobs:
+  hello:
+    run-on: ubuntu-latest
+    steps:
+      - run: echo "hello world"
+      - use: actions/checkout@v4
